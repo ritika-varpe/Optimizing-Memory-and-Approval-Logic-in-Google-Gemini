@@ -1,0 +1,21 @@
+{
+  "Pune": {
+    "approval_limit": 35000,
+    "banned_vendors": [
+      "BadRock Cements",
+      "and we strictly avoid 'BadRock Cements"
+    ]
+  },
+  "Mumbai": {
+    "approval_limit": 80000,
+    "banned_vendors": [
+      "BadRock Cements"
+    ]
+  },
+  "Delhi": {
+    "approval_limit": 30000,
+    "banned_vendors": [
+      "BadRock Cements"
+    ]
+  }
+}
